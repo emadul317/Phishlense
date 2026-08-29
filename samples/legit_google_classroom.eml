@@ -1,0 +1,27 @@
+Delivered-To: student.name@g.bracu.ac.bd
+Return-Path: <3aB7x=student.name=g.bracu.ac.bd@bounce.classroom.google.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id abc123
+        for <student.name@g.bracu.ac.bd>;
+        Wed, 13 Aug 2026 21:11:04 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce.classroom.google.com designates 209.85.220.65 as permitted sender)
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@classroom.google.com header.s=20230601;
+       spf=pass smtp.mailfrom=bounce.classroom.google.com;
+       dmarc=pass (p=REJECT sp=REJECT) header.from=classroom.google.com
+From: "Mahzabin Alamgir (Google Classroom)" <no-reply@classroom.google.com>
+To: student.name@g.bracu.ac.bd
+Subject: New announcement: "Metadata analysis"
+Message-ID: <00000000000abc1234@google.com>
+Date: Thu, 14 Aug 2026 04:11:04 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello class,
+
+A new announcement has been posted in Digital Forensics.
+Please review the material on metadata analysis before the next session.
+
+Open in Classroom: https://classroom.google.com/c/announcement/12345
+
+- Google Classroom

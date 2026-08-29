@@ -1,0 +1,24 @@
+# ---- PhishLens ----
+
+# Real mailbox data pulled from Gmail — NEVER commit.
+# These contain real personal emails (bank statements, security alerts,
+# private messages) and must stay local only. Keep your own copies outside git.
+all_mail_dump/
+inbox_dump/
+*.eml.local
+mail_dump/
+
+# Local credentials / config (e.g. Gmail app password)
+config.local.json
+.env
+*.secret
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+*.egg-info/
+.pytest_cache/
+.DS_Store

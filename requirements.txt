@@ -1,0 +1,13 @@
+# PhishLens dependencies
+# Phase 1 (walking skeleton) uses only the Python standard library.
+# The packages below are added in later phases; install when you reach them.
+
+# Phase 2 - detection modules
+tldextract>=5.1
+python-Levenshtein>=0.25
+dnspython>=2.6
+requests>=2.31
+
+# Phase 4 - interface & reporting
+streamlit>=1.36
+reportlab>=4.2

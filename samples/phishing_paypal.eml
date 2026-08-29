@@ -1,0 +1,26 @@
+Delivered-To: student.name@g.bracu.ac.bd
+Return-Path: <billing@secure-paypa1-alert.com>
+Received: from vps-3391.hostwindsdns.com (vps-3391.hostwindsdns.com. [45.137.22.181])
+        by mx.google.com with ESMTP id xyz789
+        for <student.name@g.bracu.ac.bd>;
+        Wed, 13 Aug 2026 15:52:39 -0700 (PDT)
+Received-SPF: softfail (google.com: domain of transitioning billing@secure-paypa1-alert.com does not designate 45.137.22.181 as a permitted sender)
+Authentication-Results: mx.google.com;
+       dkim=none;
+       spf=softfail smtp.mailfrom=billing@secure-paypa1-alert.com;
+       dmarc=fail (p=NONE) header.from=paypal.com
+From: "PayPal Service" <security@paypal.com>
+Reply-To: <verify@account-security-check.info>
+To: student.name@g.bracu.ac.bd
+Subject: [Action Required] Your account is limited - verify within 24h
+X-Spam-Status: Yes, score=9.8 required=5.0
+Message-ID: <7f3a9c2e11@secure-paypa1-alert.com>
+Date: Wed, 13 Aug 2026 15:52:39 -0700
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html><body>
+<p>Dear Customer,</p>
+<p>Your account has been <b>limited</b>. You must verify within 24 hours or it will be suspended.</p>
+<p><a href="http://account-security-check.info/login">Verify your account (paypal.com)</a></p>
+</body></html>
